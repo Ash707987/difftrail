@@ -1,0 +1,16 @@
+{
+  "name": "difftrail",
+  "version": "0.1.0",
+  "description": "A review map for Git changes, right in your terminal.",
+  "type": "module",
+  "bin": { "difftrail": "difftrail.mjs" },
+  "files": ["difftrail.mjs"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ash707987/difftrail.git"
+  },
+  "keywords": ["git", "code-review", "diff", "developer-tools"],
+  "license": "MIT"
+}
